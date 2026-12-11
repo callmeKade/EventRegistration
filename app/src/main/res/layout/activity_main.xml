@@ -1,0 +1,59 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp" >
+
+    <TextView
+        android:id="@+id/title_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="Event Registration"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/fullName_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Full Name:"
+        android:labelFor="@id/getFullName_text"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/getFullName_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Dela Cruz, Juan"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/email_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email address:"
+        android:labelFor="@id/getEmail_text"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/getEmail_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="email@example.com"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="(status goes here)"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/register_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Register" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pascual_Lab1_INF253</string>
+    <string name="personal_greeting">Hello, Kade!</string>
+    <string name="opne_lifecycle">Open Lifecycle demo</string>
+    <string name="back_to_greeting">Back to greeting</string>
+    <string name="lifecycle_title">Activity Lifecycle demo</string>
+    <string name="Lifecycle_instructions">Filter Logcat by tag:Lifecycle demo</string>
+</resources>
